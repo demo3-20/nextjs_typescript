@@ -27,7 +27,17 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <nav className="w-full h-16 flex items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+          <h1 className="font-bold text-2xl">nav bar</h1>
+        </nav>
+        {children}
+        <footer className="w-full h-16 flex items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+          <p className="text-sm text-muted-foreground">
+           My App. <span className="text-xl">Footer</span>
+          </p>
+        </footer>
+      </body>
     </html>
   );
 }
